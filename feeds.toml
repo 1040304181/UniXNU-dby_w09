@@ -64,5 +64,5 @@ commit = "a9c4585dbb1b75b8594dd0ae54962cc59969d98f"
 [[source]]
 name = "QcomXnuUsbDebug"
 kind = "driver"
-git = "https://gitee.com/uni-xnu-dby-w09/QcomXnuUsbDebug"
+git = "https://github.com/1040304181/QcomXnuUsbDebug"
 commit = "62b2888c5fe57c35ebb8427802c78ac5c7fe4f7b"
